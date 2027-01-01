@@ -1,16 +1,6 @@
 {
   "skillData": [
     {
-      "name": "Html 5",
-      "icon": "SiHtml5",
-      "color": "#e44f26"
-    },
-    {
-      "name": "CSS 3",
-      "icon": "SiCss3",
-      "color": "#1572b6"
-    },
-    {
       "name": "Sass",
       "icon": "SiSass",
       "color": "#cd669a"
